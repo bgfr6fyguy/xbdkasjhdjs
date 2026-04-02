@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mi Eterno Amor</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:italic,wght@0,700;1,400&family=Great+Vibes&family=Montserrat:wght@300&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a; /* Negro elegante */
+            color: #d4af37; /* Dorado clásico */
+            font-family: 'Montserrat', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .container {
+            background: linear-gradient(145deg, #232323, #111111);
+            padding: 50px;
+            border-radius: 15px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5), inset 0 0 10px #d4af3733;
+            max-width: 600px;
+            text-align: center;
+            border: 1px solid #d4af37;
+            position: relative;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 4rem;
+            margin-bottom: 10px;
+            color: #e5c05b;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+            color: #ffffff;
+        }
+
+        .heart {
+            color: #b32d2d;
+            font-size: 2rem;
+            margin: 20px 0;
+            animation: beat 1.2s infinite;
+        }
+
+        p {
+            line-height: 1.8;
+            font-size: 1.1rem;
+            color: #e0e0e0;
+            margin-bottom: 25px;
+        }
+
+        .signature {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.5rem;
+            margin-top: 40px;
+            color: #d4af37;
+        }
+
+        .decoration {
+            width: 80%;
+            height: 1px;
+            background: linear-gradient(to right, transparent, #d4af37, transparent);
+            margin: 20px auto;
+        }
+
+        /* Animaciones */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes beat {
+            0% { transform: scale(1); }
+            15% { transform: scale(1.3); }
+            30% { transform: scale(1); }
+            45% { transform: scale(1.15); }
+            60% { transform: scale(1); }
+        }
+
+        /* Partículas de brillo de fondo */
+        .sparkle {
+            position: absolute;
+            background: #d4af37;
+            border-radius: 50%;
+            opacity: 0.3;
+            pointer-events: none;
+            animation: float 5s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0; }
+            50% { transform: translateY(-100px) rotate(360deg); opacity: 0.6; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Un mensaje exclusivo para ti</h2>
+        <h1>Mi Tesoro</h1>
+        
+        <div class="decoration"></div>
+        
+        <div class="heart">❤</div>
+
+        <p>
+            En el salón de mis pensamientos, tú eres la única obra de arte que merece ser admirada. 
+            No busco un momento efímero, sino la eternidad de tu mano, 
+            caminando bajo las estrellas con la elegancia que solo nuestro amor posee.
+        </p>
+
+        <p>
+            Eres mi calma, mi musa y la razón detrás de mi mejor sonrisa. 
+            Permíteme seguir siendo el caballero que cuide tus sueños y 
+            el hombre que te demuestre, cada día, que el amor verdadero 
+            es tan infinito como el brillo de tus ojos.
+        </p>
+
+        <div class="decoration"></div>
+
+        <p style="font-style: italic; font-size: 0.9rem;">Con todo mi respeto y devoción,</p>
+        <div class="signature">Tu Novio</div>
+    </div>
+
+    <script>
+        // Crear destellos de fondo automáticamente
+        function createSparkle() {
+            const sparkle = document.createElement('div');
+            sparkle.classList.add('sparkle');
+            const size = Math.random() * 4 + 2 + 'px';
+            sparkle.style.width = size;
+            sparkle.style.height = size;
+            sparkle.style.left = Math.random() * 100 + 'vw';
+            sparkle.style.top = Math.random() * 100 + 'vh';
+            sparkle.style.animationDuration = Math.random() * 3 + 2 + 's';
+            
+            document.body.appendChild(sparkle);
+            
+            setTimeout(() => {
+                sparkle.remove();
+            }, 5000);
+        }
+
+        setInterval(createSparkle, 300);
+    </script>
+</body>
+</html>
